@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: museum2046-ai-copilot
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: AI_PROVIDER
+        value: anthropic        # or openai / mistral / groq / none
+      - key: AI_API_KEY
+        sync: false             # you type the secret in the Render dashboard
+      - key: AI_MODEL
+        value: ""

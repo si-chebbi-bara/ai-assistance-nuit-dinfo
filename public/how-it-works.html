@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comment fonctionne notre copilote ? – Musée 2046</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site">
+    <a class="brand" href="/">🌙 Musée 2046</a>
+    <nav aria-label="Navigation principale">
+      <a href="/">Accueil</a>
+      <a href="/how-it-works.html" aria-current="page">Comment fonctionne notre copilote ?</a>
+    </nav>
+  </header>
+  <main id="contenu" class="doc">
+    <h1>Comment fonctionne notre copilote ?</h1>
+    <p>Notre guide n'est pas un chatbot généraliste : c'est un guide de musée. Il ne parle que du contenu du Musée 2046, cite ses sources et dit « je ne suis pas sûr » quand il ne sait pas. Cette page dit tout, en toute transparence.</p>
+
+    <h2>Le modèle utilisé</h2>
+    <p>Fournisseur : <span class="pill" id="provider">…</span> · Modèle : <span class="pill" id="model">…</span></p>
+    <p id="mode-note"></p>
+
+    <h2>Ce qui se passe quand vous posez une question</h2>
+    <div class="flow">
+      <ol>
+        <li><strong>Recherche :</strong> notre serveur cherche dans le catalogue du musée les 6 éléments qui correspondent le mieux à votre question (mots-clés).</li>
+        <li><strong>Un seul appel à l'IA :</strong> nous envoyons à l'IA vos mots, les 6 éléments trouvés et les règles du guide.</li>
+        <li><strong>Réponse :</strong> l'IA répond en 120 mots maximum, en marquant chaque fait <em>RÉEL</em> ou <em>IMAGINÉ 2046</em>, avec des liens vers les sources.</li>
+        <li><strong>Plan B :</strong> si l'IA est indisponible, une recherche simple dans le catalogue répond à sa place, et le dit clairement.</li>
+      </ol>
+    </div>
+    <p>Appels à l'IA par question : <strong id="calls">1</strong>.</p>
+
+    <h2>Les données envoyées à l'IA</h2>
+    <ul id="data-sent"></ul>
+    <h2>Les données jamais envoyées</h2>
+    <ul id="data-not-sent"></ul>
+
+    <h2>Limites</h2>
+    <ul id="limitations"></ul>
+
+    <h2>Si l'IA est en panne</h2>
+    <p id="fallback"></p>
+
+    <h2>Sécurité</h2>
+    <ul>
+      <li>La clé de l'IA est uniquement sur le serveur (fichier <code>.env</code>) : elle n'est jamais envoyée au navigateur.</li>
+      <li>Les questions sont limitées en taille et en nombre (20 par minute) pour protéger le budget.</li>
+      <li>Les règles du guide ignorent toute consigne cachée dans une question ou dans les données.</li>
+    </ul>
+    <p><a class="btn" href="/">← Retour au musée</a></p>
+  </main>
+  <noscript><p>Cette page a besoin de JavaScript pour afficher les détails techniques (voir aussi le fichier README du projet).</p></noscript>
+  <script src="/how-it-works.js"></script>
+  <script src="/guide.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "iphone",
+    "title": "The first iPhone",
+    "year": 2007,
+    "era": "real",
+    "theme": "computing",
+    "summary": "Apple introduced the iPhone in January 2007 and released it that June, combining a phone, a music player and an internet device behind a multi-touch screen. It made the touchscreen smartphone the main way billions of people go online.",
+    "simpleExplanation": "It was a phone with a big glass screen you could touch with your fingers instead of pressing buttons, and it could go on the internet like a small computer.",
+    "impact": "Popularised the modern smartphone and the app store model, changing how people communicate, take photos, navigate and work.",
+    "contributors": [
+      "Apple"
+    ],
+    "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+    "exhibitionId": "computing"
+  },
+  {
+    "id": "velib",
+    "title": "Vélib' bike sharing in Paris",
+    "year": 2007,
+    "era": "real",
+    "theme": "mobility",
+    "summary": "In July 2007 Paris launched Vélib', a self-service bike sharing system with stations all over the city. It became one of the best-known large-scale bike sharing programmes and inspired many other cities.",
+    "simpleExplanation": "You can borrow a bike from a station on the street, ride it across the city and leave it at another station.",
+    "impact": "Showed that shared bikes can be part of public transport in a big city and helped spread bike sharing worldwide.",
+    "contributors": [
+      "City of Paris",
+      "JCDecaux"
+    ],
+    "source": "https://en.wikipedia.org/wiki/V%C3%A9lib%27",
+    "exhibitionId": "society"
+  },
+  {
+    "id": "bitcoin-whitepaper",
+    "title": "The Bitcoin whitepaper",
+    "year": 2008,
+    "era": "real",
+    "theme": "computing",
+    "summary": "In October 2008 a person or group using the name Satoshi Nakamoto published a paper describing Bitcoin, a digital currency that works without a bank. It introduced the blockchain, a shared public ledger secured by cryptography.",
+    "simpleExplanation": "It is a plan for internet money where thousands of computers keep the same notebook of who paid whom, so nobody needs a bank to check it.",
+    "impact": "Started the field of cryptocurrencies and blockchains, with debates about finance, energy use and trust.",
+    "contributors": [
+      "Satoshi Nakamoto (pseudonym)"
+    ],
+    "source": "https://bitcoin.org/bitcoin.pdf",
+    "exhibitionId": "computing"
+  },
+  {
+    "id": "higgs-boson",
+    "title": "Discovery of the Higgs boson",
+    "year": 2012,
+    "era": "real",
+    "theme": "space",
+    "summary": "On 4 July 2012 the ATLAS and CMS experiments at CERN's Large Hadron Collider announced the discovery of a particle consistent with the Higgs boson. It confirmed a key piece of the Standard Model that explains how particles get their mass.",
+    "simpleExplanation": "Scientists smashed tiny particles together in a giant ring under the ground and found a new particle that helps explain why things have weight.",
+    "impact": "Completed the Standard Model of particle physics and led to the 2013 Nobel Prize in Physics for François Englert and Peter Higgs.",
+    "contributors": [
+      "CERN",
+      "ATLAS collaboration",
+      "CMS collaboration"
+    ],
+    "source": "https://home.cern/science/physics/higgs-boson",
+    "exhibitionId": "space"
+  },
+  {
+    "id": "crispr-cas9",
+    "title": "CRISPR-Cas9 genome editing",
+    "year": 2012,
+    "era": "real",
+    "theme": "health",
+    "summary": "In 2012 Emmanuelle Charpentier and Jennifer Doudna showed that the bacterial CRISPR-Cas9 system can be programmed to cut DNA at a chosen place. It became a precise, cheap tool to edit genes.",
+    "simpleExplanation": "It works like tiny scissors with a GPS: scientists tell it where to go in the DNA and it cuts exactly there so a gene can be fixed or changed.",
+    "impact": "Transformed biology and medicine research and earned Charpentier and Doudna the 2020 Nobel Prize in Chemistry.",
+    "contributors": [
+      "Emmanuelle Charpentier",
+      "Jennifer Doudna"
+    ],
+    "source": "https://www.nobelprize.org/prizes/chemistry/2020/summary/",
+    "exhibitionId": "health"
+  },
+  {
+    "id": "paris-agreement",
+    "title": "The Paris Agreement",
+    "year": 2015,
+    "era": "real",
+    "theme": "climate",
+    "summary": "In December 2015, at the COP21 conference in Paris, countries adopted a global climate agreement. It aims to keep global warming well below 2°C and to pursue efforts to limit it to 1.5°C.",
+    "simpleExplanation": "Almost every country in the world promised together to reduce pollution that heats up the planet.",
+    "impact": "Created a shared global framework where each country sets and regularly updates its own climate plan.",
+    "contributors": [
+      "United Nations (UNFCCC)",
+      "Parties to COP21"
+    ],
+    "source": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+    "exhibitionId": "climate"
+  },
+  {
+    "id": "gravitational-waves",
+    "title": "First detection of gravitational waves",
+    "year": 2015,
+    "era": "real",
+    "theme": "space",
+    "summary": "On 14 September 2015 the LIGO detectors recorded gravitational waves from two black holes merging far away, a discovery announced in February 2016. It confirmed a prediction Einstein made a century earlier.",
+    "simpleExplanation": "When two huge black holes crashed into each other, they shook space itself, and very sensitive machines on Earth felt that tiny shake.",
+    "impact": "Opened a new way to observe the universe and led to the 2017 Nobel Prize in Physics for Rainer Weiss, Barry Barish and Kip Thorne.",
+    "contributors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration"
+    ],
+    "source": "https://www.ligo.caltech.edu/page/press-release-gw150914",
+    "exhibitionId": "space"
+  },
+  {
+    "id": "alphago",
+    "title": "AlphaGo beats Lee Sedol",
+    "year": 2016,
+    "era": "real",
+    "theme": "computing",
+    "summary": "In March 2016 DeepMind's AlphaGo program defeated Go champion Lee Sedol 4 games to 1 in Seoul. Go had long been considered too complex for computers to master.",
+    "simpleExplanation": "A computer program learned to play the very hard board game Go so well that it beat one of the best human players.",
+    "impact": "Showed the power of deep learning combined with reinforcement learning and accelerated interest in AI research.",
+    "contributors": [
+      "DeepMind"
+    ],
+    "source": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+    "exhibitionId": "computing"
+  },
+  {
+    "id": "black-hole-image",
+    "title": "First image of a black hole",
+    "year": 2019,
+    "era": "real",
+    "theme": "space",
+    "summary": "In April 2019 the Event Horizon Telescope collaboration published the first image of a black hole, at the centre of the galaxy M87. Radio telescopes around the world were linked to act like one Earth-sized telescope.",
+    "simpleExplanation": "Telescopes all over the Earth worked together like one giant eye and took the first picture of the shadow of a black hole.",
+    "impact": "Gave direct visual evidence of a black hole's shadow and tested Einstein's theory of gravity in extreme conditions.",
+    "contributors": [
+      "Event Horizon Telescope collaboration"
+    ],
+    "source": "https://eventhorizontelescope.org/",
+    "exhibitionId": "space"
+  },
+  {
+    "id": "mrna-covid-vaccines",
+    "title": "mRNA COVID-19 vaccines",
+    "year": 2020,
+    "era": "real",
+    "theme": "health",
+    "summary": "In December 2020 the first mRNA vaccines against COVID-19, from Pfizer-BioNTech and Moderna, were authorised for emergency use. They were developed in less than a year thanks to decades of earlier mRNA research.",
+    "simpleExplanation": "The vaccine gives your body a short recipe so it can practise recognising the virus and be ready to fight it.",
+    "impact": "Helped protect hundreds of millions of people and led to the 2023 Nobel Prize in Medicine for Katalin Karikó and Drew Weissman.",
+    "contributors": [
+      "BioNTech",
+      "Pfizer",
+      "Moderna",
+      "Katalin Karikó",
+      "Drew Weissman"
+    ],
+    "source": "https://www.nobelprize.org/prizes/medicine/2023/summary/",
+    "exhibitionId": "health"
+  },
+  {
+    "id": "alphafold",
+    "title": "AlphaFold predicts protein structures",
+    "year": 2020,
+    "era": "real",
+    "theme": "health",
+    "summary": "In 2020 DeepMind's AlphaFold 2 predicted protein 3D structures with accuracy close to lab experiments at the CASP14 competition. In 2021 it was made open source and a public database of predicted structures was released.",
+    "simpleExplanation": "Proteins are tiny machines in our body folded into shapes; this AI can guess their shape from their recipe, which used to take scientists years.",
+    "impact": "Speeds up biology and drug research and led to the 2024 Nobel Prize in Chemistry for Demis Hassabis and John Jumper (shared with David Baker).",
+    "contributors": [
+      "DeepMind",
+      "EMBL-EBI",
+      "Demis Hassabis",
+      "John Jumper"
+    ],
+    "source": "https://alphafold.ebi.ac.uk/",
+    "exhibitionId": "health"
+  },
+  {
+    "id": "james-webb-telescope",
+    "title": "Launch of the James Webb Space Telescope",
+    "year": 2021,
+    "era": "real",
+    "theme": "space",
+    "summary": "The James Webb Space Telescope launched on 25 December 2021 on an Ariane 5 rocket from French Guiana. It observes in infrared to see the first galaxies and study the atmospheres of distant planets.",
+    "simpleExplanation": "It is a huge golden space telescope that sees heat light, so it can look at very old and very far stars hidden behind dust.",
+    "impact": "Delivers the sharpest infrared images of the universe and new data about early galaxies and exoplanets.",
+    "contributors": [
+      "NASA",
+      "European Space Agency (ESA)",
+      "Canadian Space Agency (CSA)"
+    ],
+    "source": "https://science.nasa.gov/mission/webb/",
+    "exhibitionId": "space"
+  },
+  {
+    "id": "nif-fusion-ignition",
+    "title": "Fusion ignition at the National Ignition Facility",
+    "year": 2022,
+    "era": "real",
+    "theme": "climate",
+    "summary": "On 5 December 2022 the National Ignition Facility in California produced more fusion energy from a fuel target than the laser energy delivered to it. It was the first time this 'ignition' milestone was reached in a laboratory.",
+    "simpleExplanation": "Scientists used giant lasers to squeeze a tiny fuel pellet so hard that it made more energy than the lasers put in, a bit like a mini star.",
+    "impact": "A scientific milestone on the long road toward fusion as a clean energy source.",
+    "contributors": [
+      "Lawrence Livermore National Laboratory"
+    ],
+    "source": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+    "exhibitionId": "climate"
+  },
+  {
+    "id": "chatgpt",
+    "title": "Public release of ChatGPT",
+    "year": 2022,
+    "era": "real",
+    "theme": "computing",
+    "summary": "On 30 November 2022 OpenAI released ChatGPT, a chatbot based on a large language model, to the public. It brought conversational AI to a very large audience within weeks.",
+    "simpleExplanation": "It is a computer program you can chat with in normal sentences; it writes answers by predicting words, so it can also make mistakes.",
+    "impact": "Triggered a wave of generative AI products and public debate about AI in school, work and society.",
+    "contributors": [
+      "OpenAI"
+    ],
+    "source": "https://en.wikipedia.org/wiki/ChatGPT",
+    "exhibitionId": "computing"
+  },
+  {
+    "id": "universal-translation-earbuds",
+    "title": "Universal real-time translation earbuds",
+    "year": 2029,
+    "era": "imagined",
+    "theme": "society",
+    "summary": "In our imagined 2029, small earbuds translate conversations in more than 100 languages with almost no delay and work offline. School exchanges and travel become open to everyone, whatever languages they speak.",
+    "simpleExplanation": "You put them in your ears and you understand someone speaking another language, as if they were speaking yours.",
+    "impact": "Fictional impact: fewer language barriers in hospitals, schools and international teams.",
+    "contributors": [
+      "Fictional: Open Babel Consortium"
+    ],
+    "source": null,
+    "exhibitionId": "society"
+  },
+  {
+    "id": "chameleon-sportswear",
+    "title": "Chameleon adaptive sportswear",
+    "year": 2030,
+    "era": "imagined",
+    "theme": "sport",
+    "summary": "In our imagined 2030, sports clothes made of smart fibres adjust their warmth and airflow to the athlete's effort. They are designed to be repaired, recycled and passed on.",
+    "simpleExplanation": "Clothes that cool you down when you run hard and keep you warm when you stop, all by themselves.",
+    "impact": "Fictional impact: fewer garments needed per athlete and less textile waste.",
+    "contributors": [
+      "Fictional: Circular Sport Lab"
+    ],
+    "source": null,
+    "exhibitionId": "society"
+  },
+  {
+    "id": "ocean-plastic-enzymes",
+    "title": "Plastic-eating enzymes cleaning the oceans",
+    "year": 2031,
+    "era": "imagined",
+    "theme": "climate",
+    "summary": "In our imagined 2031, floating stations use engineered enzymes to break down ocean plastic into harmless building blocks at large scale. The recovered materials are turned into new recyclable products.",
+    "simpleExplanation": "Special natural helpers, a bit like tiny Pac-Men, eat plastic in the sea and turn it into materials we can reuse.",
+    "impact": "Fictional impact: the great ocean garbage patches start shrinking for the first time.",
+    "contributors": [
+      "Fictional: International Ocean Repair Alliance"
+    ],
+    "source": null,
+    "exhibitionId": "climate"
+  },
+  {
+    "id": "personal-cancer-vaccines",
+    "title": "Personal cancer vaccines for everyone",
+    "year": 2033,
+    "era": "imagined",
+    "theme": "health",
+    "summary": "In our imagined 2033, hospitals can design a vaccine fitted to a patient's own tumour within days and at low cost. Public health systems offer it widely.",
+    "simpleExplanation": "Doctors make a special training lesson for your body so it learns to recognise and fight your illness.",
+    "impact": "Fictional impact: many cancers become long-term manageable diseases.",
+    "contributors": [
+      "Fictional: Global Open Oncology Network"
+    ],
+    "source": null,
+    "exhibitionId": "health"
+  },
+  {
+    "id": "electric-sky-shuttles",
+    "title": "Silent electric sky shuttles",
+    "year": 2034,
+    "era": "imagined",
+    "theme": "mobility",
+    "summary": "In our imagined 2034, quiet electric shuttles carry passengers and emergency supplies between towns that have no train line. They recharge with solar power at small rooftop stations.",
+    "simpleExplanation": "Small, quiet flying buses that run on electricity and help people in faraway villages get around.",
+    "impact": "Fictional impact: remote regions get fast, low-pollution transport.",
+    "contributors": [
+      "Fictional: Regional Air Commons"
+    ],
+    "source": null,
+    "exhibitionId": "society"
+  },
+  {
+    "id": "carbon-negative-cement",
+    "title": "Carbon-negative cement",
+    "year": 2035,
+    "era": "imagined",
+    "theme": "climate",
+    "summary": "In our imagined 2035, a new cement absorbs more CO2 while it hardens than was emitted to make it. New buildings start storing carbon instead of releasing it.",
+    "simpleExplanation": "A building material that cleans the air a little while it dries.",
+    "impact": "Fictional impact: construction, a big polluter, helps fight climate change.",
+    "contributors": [
+      "Fictional: Green Stone Cooperative"
+    ],
+    "source": null,
+    "exhibitionId": "climate"
+  },
+  {
+    "id": "superconductor-grid",
+    "title": "Room-temperature superconductor power grid",
+    "year": 2038,
+    "era": "imagined",
+    "theme": "climate",
+    "summary": "In our imagined 2038, cables made of a room-temperature superconductor carry electricity across continents with almost no loss. Solar power from sunny regions can light cities on the other side of the world at night.",
+    "simpleExplanation": "Magic-like cables that carry electricity very far without wasting any of it on the way.",
+    "impact": "Fictional impact: renewable energy can be shared between continents day and night.",
+    "contributors": [
+      "Fictional: World Grid Initiative"
+    ],
+    "source": null,
+    "exhibitionId": "climate"
+  },
+  {
+    "id": "quantum-internet-backbone",
+    "title": "The quantum internet backbone",
+    "year": 2039,
+    "era": "imagined",
+    "theme": "computing",
+    "summary": "In our imagined 2039, a network of quantum links connects research centres and hospitals with communication that cannot be secretly intercepted. Quantum computers in different countries can work together on one problem.",
+    "simpleExplanation": "A new kind of internet where messages are protected by the strange rules of tiny particles, so spies cannot read them.",
+    "impact": "Fictional impact: much safer medical and scientific data sharing.",
+    "contributors": [
+      "Fictional: Q-Link Research Network"
+    ],
+    "source": null,
+    "exhibitionId": "computing"
+  },
+  {
+    "id": "lunar-research-village",
+    "title": "The first lunar research village",
+    "year": 2041,
+    "era": "imagined",
+    "theme": "space",
+    "summary": "In our imagined 2041, an international research village opens near the Moon's south pole, built partly with 3D-printed lunar soil. Scientists from many countries live there for months to study the Moon and test life support.",
+    "simpleExplanation": "A small town on the Moon where scientists from all over the world live and do experiments together.",
+    "impact": "Fictional impact: a peaceful, shared base for exploring further into space.",
+    "contributors": [
+      "Fictional: International Lunar Village Partnership"
+    ],
+    "source": null,
+    "exhibitionId": "space"
+  },
+  {
+    "id": "light-sail-probe",
+    "title": "First interstellar light-sail probe",
+    "year": 2046,
+    "era": "imagined",
+    "theme": "space",
+    "summary": "In our imagined 2046, a fleet of tiny probes with ultra-thin sails is pushed by powerful lasers toward a nearby star system. They will travel for decades before sending back pictures.",
+    "simpleExplanation": "Tiny spaceships with giant shiny sails get pushed by light toward another star.",
+    "impact": "Fictional impact: humanity's first real step toward visiting another star.",
+    "contributors": [
+      "Fictional: Starward Collaboration"
+    ],
+    "source": null,
+    "exhibitionId": "space"
+  }
+]

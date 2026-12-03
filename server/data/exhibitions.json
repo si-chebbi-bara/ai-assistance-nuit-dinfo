@@ -1,0 +1,42 @@
+[
+  {
+    "id": "space",
+    "title": "Space & the Universe",
+    "type": "permanent",
+    "description": "From the tiniest particles to the edge of the visible universe: telescopes, detectors and the first steps toward living beyond Earth.",
+    "theme": "space",
+    "route": "/#room-space"
+  },
+  {
+    "id": "health",
+    "title": "Health & Life",
+    "type": "permanent",
+    "description": "Gene editing, fast vaccines and medicine tailored to each person: how science learned to read and repair life.",
+    "theme": "health",
+    "route": "/#room-health"
+  },
+  {
+    "id": "climate",
+    "title": "Climate & Energy",
+    "type": "permanent",
+    "description": "Global agreements, clean energy and the technologies that help repair the planet.",
+    "theme": "climate",
+    "route": "/#room-climate"
+  },
+  {
+    "id": "computing",
+    "title": "Computing & AI",
+    "type": "permanent",
+    "description": "Smartphones, digital money, artificial intelligence and the networks that connect us.",
+    "theme": "computing",
+    "route": "/#room-computing"
+  },
+  {
+    "id": "society",
+    "title": "Society & Mobility",
+    "type": "temporary",
+    "description": "How we move around our cities and understand each other across languages.",
+    "theme": "society",
+    "route": "/#room-society"
+  }
+]
